@@ -6,12 +6,12 @@
   "type": "module",
   "scripts": {
     "seed": "tsx create_index.ts",
-    "start": "tsx moss_vercel.ts"
+    "start": "node init && tsx moss_vercel.ts"
   },
   "dependencies": {
     "@moss-tools/vercel-sdk": "file:../../../packages/vercel-sdk",
     "@moss-js/moss": "^1.26.0",
-    "@ai-sdk/openai": "^4.0.0", 
+    "@ai-sdk/openai": "^4.0.0",
     "ai": "^7.0.0",
     "zod": "^4.6.6",
     "dotenv": "^16.4.5"

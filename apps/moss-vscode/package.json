@@ -153,7 +153,7 @@
   },
   "scripts": {
     "vscode:prepublish": "npm run build",
-    "build": "node esbuild.mjs",
+    "build": "node init && node esbuild.mjs",
     "watch": "node esbuild.mjs --watch",
     "typecheck": "tsc --noEmit",
     "prepackage": "node scripts/prepackage.mjs",

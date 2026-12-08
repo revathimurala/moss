@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Minimal token-vending backend for the Moss iOS BackendTokenAuthenticator sample",
   "scripts": {
-    "start": "node server.mjs"
+    "start": "node init && node server.mjs"
   },
   "engines": {
     "node": ">=20.0.0"

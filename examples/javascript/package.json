@@ -29,9 +29,9 @@
     "node": ">=20.9.0"
   },
   "scripts": {
-    "start": "tsx comprehensive_sample.ts",
+    "start": "node init && tsx comprehensive_sample.ts",
     "load-and-query": "tsx load_and_query_sample.ts",
-    "dev": "tsx --watch comprehensive_sample.ts",
+    "dev": "node init && tsx --watch comprehensive_sample.ts",
     "type-check": "tsc --noEmit",
     "lint": "ESLINT_USE_FLAT_CONFIG=true eslint .",
     "format": "prettier --write .",
